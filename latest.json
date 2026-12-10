@@ -1,0 +1,11 @@
+{
+  "format": "shot.release/1",
+  "name": "shot",
+  "version": "0.1.133",
+  "url": "shot-0.1.133.zip",
+  "sha256": "2a5d7d4685e1f84d954b476275293bc55d41f0c9ecca31681e739447c4778e66",
+  "size": 5468583,
+  "minNode": "24.0.0",
+  "publishedAt": "2026-12-10T03:22:14.269Z",
+  "commit": "4172b36facdb"
+}
